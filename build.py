@@ -136,7 +136,7 @@ def render(d):
     if b.get("phone"):
         contact.append(row("Phone", f'<a href="tel:{e(b["phone"])}">{e(phone(b["phone"]))}</a>'))
     contact.append(row("Location", e(b["location"]["address"])))
-    for net in ("LinkedIn", "GitHub"):
+    for net in ("Website", "LinkedIn", "GitHub"):
         if net in by_net:
             url = by_net[net]["url"]
             shown = re.sub(r"^https?://(www\.)?", "", url).rstrip("/")

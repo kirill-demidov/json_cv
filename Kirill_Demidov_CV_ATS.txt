@@ -1,6 +1,6 @@
 KIRILL DEMIDOV
 Data Engineering Lead | FinOps, Product Metrics & AI-Native Analytics
-kirill.demidov@gmail.com | +972542332917 | Tel Aviv, Israel | github.com/kirill-demidov | linkedin.com/in/kirill-demidov-72711317
+kirill.demidov@gmail.com | +972542332917 | Tel Aviv, Israel | demidov.co.il | github.com/kirill-demidov | linkedin.com/in/kirill-demidov-72711317
 ========================================================================
 
 Data engineering lead who owns both sides of the platform: the product metrics decisions run on, and the cloud bill that produces them. Cut BigQuery spend by 50% through slot reservation redesign and per-team cost attribution, and run FinOps as a standing discipline — cost dashboards, query analyzers, and budget monitoring — not a one-off cleanup. 18 years in BI and data platforms, the last 6 leading teams in mobile gaming and adtech on GCP, now building AI-native tooling (MCP servers, agentic workflows) that keeps AI coding agents effective in a real codebase.
@@ -112,4 +112,4 @@ LANGUAGES
 ------------------------------------------------------------------------
 Hebrew (Native speaker), Russian (Native speaker), English (Fluent)
 
-Generated 2026-11-04 from cv_Kirill_Demidov_DE.json
+Generated 2026-12-27 from cv_Kirill_Demidov_DE.json
